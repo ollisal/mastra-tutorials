@@ -2,6 +2,7 @@ node_modules/
 .env
 .mastra/
 .agents/
+.vscode/
 
 # Ignore local databases and SQLite journals in the public directory
 src/mastra/public/*.db
