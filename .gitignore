@@ -1,0 +1,12 @@
+node_modules/
+.env
+.mastra/
+.agents/
+
+# Ignore local databases and SQLite journals in the public directory
+src/mastra/public/*.db
+src/mastra/public/*.db-journal
+src/mastra/public/*.db-shm
+src/mastra/public/*.db-wal
+src/mastra/public/*.duckdb
+src/mastra/public/*.duckdb.wal
