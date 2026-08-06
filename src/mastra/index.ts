@@ -12,10 +12,13 @@ import { startScheduleTool, stopScheduleTool } from './tools/schedule-tools';
 import { webFetchTool } from './tools/web-fetch-tool';
 
 import { agent } from './agents/agent';
-import { chefAgent } from './agents/chefAgent';
+import { createChef } from './agents/chefAgent';
 
 export const mastra = new Mastra({
-  agents: { agent, chefAgent },
+  agents: {
+    agent,
+    chef: createChef({ conversational: true })
+  },
   tools: { startScheduleTool, stopScheduleTool, webFetchTool },
   storage: new MastraCompositeStore({
     id: 'composite-storage',
